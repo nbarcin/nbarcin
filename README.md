@@ -2,7 +2,7 @@
 
 🎓 Bachelor’s & Master’s Degree in Computer Science  
 
-I am an AI Engineer focused on Large Language Models (LLMs), intelligent agents, retrieval systems, and applied machine learning.
+I am an AI Engineer focused on Large Language Models (LLMs), and applied machine learning.
 
 My background includes building end-to-end AI and data science projects across:
 
@@ -31,8 +31,6 @@ I am currently focused on building production-oriented AI systems involving:
 
 - Large Language Models (LLMs)
 - Prompt Engineering
-- Retrieval-Augmented Generation (RAG)
-- AI Agents & Tool Use
 - Intelligent Automation
 - Applied Generative AI
 
