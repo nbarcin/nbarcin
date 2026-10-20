@@ -2,8 +2,6 @@
 
 🎓 Bachelor’s & Master’s Degree in Computer Science  
 
-I am an AI Engineer focused on Large Language Models (LLMs), and applied machine learning.
-
 My background includes building end-to-end AI and data science projects across:
 
 - Machine Learning
